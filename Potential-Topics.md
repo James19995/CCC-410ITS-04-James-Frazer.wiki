@@ -11,6 +11,9 @@ GNS3 was one of the suggested projects, and after looking into the program furth
 * Document Labs in a clear manner that students would be able to complete them with little to no assistance 
 * Create a google drive folder or substitute containing the new labs and any other documentation or starter files
 
+
+
+
 # Vyos GUI Development
 ## topic definition
 Work to complete a web GUI for vyos that was started last year. The GUI should be an easy to use and understand tool for configuring vyos. This would include easy interfaces for reading and editing Firewall Nat Logging  Networking etc.
