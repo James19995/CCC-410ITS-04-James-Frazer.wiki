@@ -5,9 +5,11 @@ Using GNS3 to recreate existing course labs for classes such as SEC-350 and SYS-
 GNS3 was one of the suggested projects, and after looking into the program further I had a large interest in using it for my capstone.
 ## description of what topic will entail
 * Downloading the latest version of [GNS3](https://www.gns3.com/software/download)
+* Create a lab that would walk through any download setup and basic uses of GNS3
 * Download labs that are to be converted/remade 
 * Complete Lab deliverable and learning goals with the GNS3 software
 * Document Labs in a clear manner that students would be able to complete them with little to no assistance 
+* Create a google drive folder or substitute containing the new labs and any other documentation or starter files
 
 # Topic two
 ## topic definition
