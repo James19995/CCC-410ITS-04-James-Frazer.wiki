@@ -11,9 +11,14 @@ GNS3 was one of the suggested projects, and after looking into the program furth
 * Document Labs in a clear manner that students would be able to complete them with little to no assistance 
 * Create a google drive folder or substitute containing the new labs and any other documentation or starter files
 
-# Topic two
+# Vyos GUI Development
 ## topic definition
-test
-## why you are interested
-test
+Work to complete a web GUI for vyos that was started last year.
+## Why I am Interested
+This was  honestly something I allays wished for when working in vyos during my classes at Champlain. 
 ## description of what topic will entail
+* Look over all the work done in year prior 
+* Assess what needs completed/added/fixed to be considered finished
+* Learn how the interface is interacting with the vyos 
+* polish and bug test the interface 
+* present a working model with documentation and code
