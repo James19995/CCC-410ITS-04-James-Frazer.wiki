@@ -8,15 +8,9 @@
 | | Good list of videos for learning basic setup and use of GNS3. |
 | [4](references#4) | [GNS3 official documentation](https://docs.gns3.com/docs/)
 | | The official published documentation for GNS3. |
-| [5](references#3) | [GNS3 marketplace labs](https://gns3.com/marketplace/labs)
+| [5](references#5) | [GNS3 marketplace labs](https://gns3.com/marketplace/labs)
 | | Place to get labs made by others that can be used to test my skills after learning the product as well as to see what it can do. | 
-| [6](references#4) | [GNS3 community form](https://gns3.com/community/featured)
+| [6](references#6) | [GNS3 community form](https://gns3.com/community/featured)
 | | Could be use to find fixes to common problems and discus use of the product within its community of users. |
-| [7](references#3) |  
-| |  |
-| [8](references#4) | 
-| |
-| [9](references#3) |  
-| |  |
-| [10](references#4) | 
-| |
+| [7](references#7) |  [Gil, Pablo & Garcia, Gabriel & Delgado, Angel & Medina, Rosa & Calderon, Antonio & Marti, Patricia. (2015). Computer networks virtualization with GNS3: Evaluating a solution to optimize resources and achieve a distance learning. 2015. 10.1109/FIE.2014.7044343. ] (https://www.researchgate.net/publication/283836294_Computer_networks_virtualization_with_GNS3_Evaluating_a_solution_to_optimize_resources_and_achieve_a_distance_learning)
+| | Is a text evaluating GNS3 as an education resource and solution with distance learning. |
