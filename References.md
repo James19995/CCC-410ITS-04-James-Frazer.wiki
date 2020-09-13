@@ -4,10 +4,10 @@
 |  | Comprehensive book over viewing basic use of GNS3 |
 | [2](references#2) | [Welsh, C. (2013). GNS3 Network simulation guide. Packt Publishing](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/reader.action?docID=1441778&query=).
 | |  This text has numerous case studies on building simulated networks |
-| [3](references#3) |  
-| |  |
-| [4](references#4) | 
-| |
+| [3](references#3) | [Configure GNS3 YouTube playlist by XtremelE](https://www.youtube.com/playlist?list=PLkkE6-l1VMczfXNL5MaVJfYNeu2lT4-6X).
+| | Good list of videos for learning basic setup and use of GNS3. |
+| [4](references#4) | [GNS3 official documentation](https://docs.gns3.com/docs/)
+| | The official published documentation for GNS3
 | [5](references#3) |  
 | |  |
 | [6](references#4) | 
