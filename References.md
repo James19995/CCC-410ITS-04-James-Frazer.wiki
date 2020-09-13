@@ -1,9 +1,9 @@
 | | Citation |
 | -- | -- |
 | [1](references#1) | [Neumann, J. C. (2015). The book of GNS3: Build virtual network labs using Cisco, Juniper, and more. No Starch Press](https://b-ok.cc/book/2573849/9ea91e)
-|  | Comprehensive book over viewing basic use of GNS3 |
+|  | Comprehensive book over viewing basic use of GNS3. |
 | [2](references#2) | [Welsh, C. (2013). GNS3 Network simulation guide. Packt Publishing](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/reader.action?docID=1441778&query=)
-| |  This text has numerous case studies on building simulated networks |
+| |  This text has numerous case studies on building simulated networks. |
 | [3](references#3) | [Configure GNS3 YouTube playlist by XtremelE](https://www.youtube.com/playlist?list=PLkkE6-l1VMczfXNL5MaVJfYNeu2lT4-6X)
 | | Good list of videos for learning basic setup and use of GNS3. |
 | [4](references#4) | [GNS3 official documentation](https://docs.gns3.com/docs/)
@@ -11,7 +11,7 @@
 | [5](references#3) | [GNS3 marketplace labs](https://gns3.com/marketplace/labs)
 | | Place to get labs made by others that can be used to test my skills after learning the product as well as to see what it can do. | 
 | [6](references#4) | [GNS3 community form](https://gns3.com/community/featured)
-| | Could be use to find fixes to common problems and discus use of the product within its community of users.
+| | Could be use to find fixes to common problems and discus use of the product within its community of users. |
 | [7](references#3) |  
 | |  |
 | [8](references#4) | 
