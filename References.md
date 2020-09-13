@@ -7,7 +7,7 @@
 | [3](references#3) | [Configure GNS3 YouTube playlist by XtremelE](https://www.youtube.com/playlist?list=PLkkE6-l1VMczfXNL5MaVJfYNeu2lT4-6X)
 | | Good list of videos for learning basic setup and use of GNS3. |
 | [4](references#4) | [GNS3 official documentation](https://docs.gns3.com/docs/)
-| | The official published documentation for GNS3
+| | The official published documentation for GNS3. |
 | [5](references#3) | [GNS3 marketplace labs](https://gns3.com/marketplace/labs)
 | | Place to get labs made by others that can be used to test my skills after learning the product as well as to see what it can do. | 
 | [6](references#4) | [GNS3 community form](https://gns3.com/community/featured)
