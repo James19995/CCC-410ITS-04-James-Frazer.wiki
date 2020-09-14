@@ -1,1 +1,2 @@
-![](https://gist.githubusercontent.com/James19995/d71b8a1d4ea210005484d650a9ced78e/raw/491da9bf5bf882a0aa7a0eb86b65ec9faa1e9617/Capstone%2520mind%2520map%25209_3)
+https://app.lucidchart.com/documents/view/600b9ef8-a4f1-4a10-92ab-71bad9b7c6f8/0_0
+![](https://app.lucidchart.com/documents/view/600b9ef8-a4f1-4a10-92ab-71bad9b7c6f8/0_0)
