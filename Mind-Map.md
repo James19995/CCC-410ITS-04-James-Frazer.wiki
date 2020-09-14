@@ -1,1 +1,1 @@
-![Capstone Mind Map](https://i.ibb.co/gv1vmYP/GNS3-Capstone-mind-map.png)
+![](https://gist.githubusercontent.com/James19995/d71b8a1d4ea210005484d650a9ced78e/raw/491da9bf5bf882a0aa7a0eb86b65ec9faa1e9617/Capstone%2520mind%2520map%25209_3)
