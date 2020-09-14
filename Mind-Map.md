@@ -1,1 +1,1 @@
-![](https://app.lucidchart.com/documents/view/600b9ef8-a4f1-4a10-92ab-71bad9b7c6f8)
+![Capstone Mind Map](https://i.ibb.co/gv1vmYP/GNS3-Capstone-mind-map.png)
