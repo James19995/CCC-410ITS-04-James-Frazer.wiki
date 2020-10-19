@@ -5,7 +5,6 @@ The goal for project 1 was to create the necessary documentation and labs for so
 [Project Board](https://github.com/James19995/CCC-410ITS-04-James-Frazer/projects/1)
 * Create instillation and setup lab
 * Create GNS3 Lab covering creation and uses of appliances
-* Deiced scope of wiki 
 * Create a GNS3 basic usage wiki
 
 # Completed Task
