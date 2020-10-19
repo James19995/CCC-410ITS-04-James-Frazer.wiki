@@ -12,7 +12,7 @@
 * Polished the git hub 
 * Finished the usage wiki for now
 * Made my presentation for project 1 complete 
-* Improved the formating of the labs
+* Improved the formatting of the labs and version of GNS3
 * Uploaded the labs to google drive and linked them to the git
 ## Week 1 (10/18-10/24):
 N/A
