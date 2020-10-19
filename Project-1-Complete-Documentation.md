@@ -28,5 +28,5 @@ Make a wiki page on the git explaining the basic of the program and how to use t
 Outcome: [wiki](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/GNS3-Usage-Wiki) can be found here <br />
 
 ## Overall Outcome
-I was able to complete the goals set for this sprint in making the tools required to  learn/teach basic uses of GNS3. I am more confident in my goal being realistic and believe that I should be capable of converting one or more classes worth of labs to us GNS3 and evaluate the pros and cons of that transition. <br />
+I was able to complete the goals set for this sprint in making the tools required to  learn/teach basic uses of GNS3. I am more confident in my goal being realistic. I believe that I should be capable of converting one or more classes worth of labs to us GNS3 and then evaluate the pros and cons of that transition. <br /> <br />
 *[References](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/References)
