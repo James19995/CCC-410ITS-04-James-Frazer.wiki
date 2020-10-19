@@ -19,7 +19,7 @@ Outcome:[LAB-0](https://drive.google.com/file/d/1GG6L1qSW4z6C5SXNlZQBk53EujwQsvl
 Create a lab explaining the three options to add appliances (vm,templet,ISO). The VM option is the easiest option for a one time add that allows for the connection of a running VM on the device to the project. Adding an appliance via template is good for devices that will continually need to be added, and is done using a .gns3a file normally from the GNS3 marketplace. Most temples will require additional files to be downloaded then uploaded to the GNS3 VM/server. Lastly you can upload .images .bin .iso for certain appliances. <br />
 
 [GNS3 marketplace](https://www.gns3.com/marketplace/appliances)<br />
-[cisco-ios](http://tfr.org/cisco-ios/)
+[cisco-ios](http://tfr.org/cisco-ios/) <br />
 Outcome:[LAB-1](https://drive.google.com/file/d/1mUjbEMe4kXhlCk33TVfVBVrpK2JQAfcO/view?usp=sharing) complete 
 
 ## GNS3 usage basic wiki
