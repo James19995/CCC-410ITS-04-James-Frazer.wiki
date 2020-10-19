@@ -26,5 +26,5 @@ Outcome:[LAB-1](https://drive.google.com/file/d/1mUjbEMe4kXhlCk33TVfVBVrpK2JQAfc
 ## GNS3 usage basic wiki
 Make a wiki page on the git explaining the basic of the program and how to use the tools it provides. The wiki should be simple and easily understood by a second year student or someone with basic modern IT knowledge.
 
-Outcome: [wiki]() can be found here
-[references](text)
+Outcome: [wiki](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/GNS3-Usage-Wiki) can be found here
+[references](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/References)
