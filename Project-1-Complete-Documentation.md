@@ -25,5 +25,8 @@ Outcome:[LAB-1](https://drive.google.com/file/d/1mUjbEMe4kXhlCk33TVfVBVrpK2JQAfc
 ## GNS3 usage basic wiki
 Make a wiki page on the git explaining the basic of the program and how to use the tools it provides. The wiki should be simple and easily understood by a second year student or someone with basic modern IT knowledge.
 
-Outcome: [wiki](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/GNS3-Usage-Wiki) can be found here <br /> <br />
+Outcome: [wiki](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/GNS3-Usage-Wiki) can be found here <br />
+
+## Overall Outcome
+I was able to complete the goals set for this sprint in making the tools required to  learn/teach basic uses of GNS3. I am more confident in my goal being realistic and believe that I should be capable of converting one or more classes worth of labs to us GNS3 and evaluate the pros and cons of that transition. <br />
 *[References](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/References)
