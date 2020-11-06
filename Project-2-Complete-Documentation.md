@@ -1,5 +1,5 @@
 # Deliverable Statement
-The goal for project 2 was to <br />
+The goal for project 2 was to set the necessary framework to make and maintain the labs.<br />
 
 # Objectives
 [Project Board](https://github.com/James19995/CCC-410ITS-04-James-Frazer/projects/2)
@@ -9,22 +9,19 @@ The goal for project 2 was to <br />
 
 # Completed Task
 ## Evaluate and decide file storage and redundancy
+Looked into the differences between popular free tier cloud storage options. <br />
 
-[GNS3 Download](https://gns3.com/software/download) <br />
-[GNS3 VM Download](https://www.gns3.com/software/download-vm) <br />
-Outcome:[LAB-0](https://drive.google.com/file/d/1GG6L1qSW4z6C5SXNlZQBk53EujwQsvlk/view?usp=sharing) complete
+[]() <br />
+Outcome:I have decided to us GitHub for the default file storage and google drive as a backup location.
 
 ## Set naming and style conventions
- 
+I have decided how to style my lab documents and made a sample file that can be used as a template.
 
-[GNS3 marketplace](https://www.gns3.com/marketplace/appliances)<br />
-[cisco-ios](http://tfr.org/cisco-ios/) <br />
-Outcome:[LAB-1](https://drive.google.com/file/d/1mUjbEMe4kXhlCk33TVfVBVrpK2JQAfcO/view?usp=sharing) complete 
+Outcome: Style and naming conventions have been set: [link]()<br /> 
 
 ##  Remake a sample lab
  
-Outcome: [wiki](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/GNS3-Usage-Wiki) can be found here <br />
-
+Outcome: 
 ## Overall Outcome
  
 *[References](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/References)
