@@ -17,7 +17,7 @@ Outcome: GitHub will be used for the default file storage and google drive as a 
 ## Set naming and style conventions
 I have decided how to style my lab documents and made a sample file that can be used as a template for labs.
 
-Outcome: Style and naming conventions have been set: [link]()<br /> 
+Outcome: Style and naming conventions have been set: [file](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/Standards.docx)<br /> 
 
 ##  Remake a sample lab
 Goal was to provide a true sample of a lab using the newly created conventions then upload to the GitHub repo and Drive under the proper naming conventions.
