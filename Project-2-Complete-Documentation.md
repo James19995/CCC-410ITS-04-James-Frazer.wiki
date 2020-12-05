@@ -12,7 +12,7 @@ The goal for project 2 was to set the necessary framework to make and maintain t
 Looked into the differences between popular free tier cloud storage options. Then made a decision as to how fills will be stored and kept redundant to avoid losses. <br />
 
 []() <br />
-Outcome:GitHub will be used for the default file storage and google drive as a backup location.
+Outcome: GitHub will be used for the default file storage and google drive as a backup location.
 
 ## Set naming and style conventions
 I have decided how to style my lab documents and made a sample file that can be used as a template for labs.
