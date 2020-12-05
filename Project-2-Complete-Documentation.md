@@ -9,19 +9,20 @@ The goal for project 2 was to set the necessary framework to make and maintain t
 
 # Completed Task
 ## Evaluate and decide file storage and redundancy
-Looked into the differences between popular free tier cloud storage options. <br />
+Looked into the differences between popular free tier cloud storage options. Then made a decision as to how fills will be stored and kept redundant to avoid losses. <br />
 
 []() <br />
-Outcome:I have decided to us GitHub for the default file storage and google drive as a backup location.
+Outcome:GitHub will be used for the default file storage and google drive as a backup location.
 
 ## Set naming and style conventions
-I have decided how to style my lab documents and made a sample file that can be used as a template.
+I have decided how to style my lab documents and made a sample file that can be used as a template for labs.
 
 Outcome: Style and naming conventions have been set: [link]()<br /> 
 
 ##  Remake a sample lab
- 
-Outcome: 
+Goal was to provide a true sample of a lab using the newly created conventions then upload to the GitHub repo and Drive under the proper naming conventions.
+
+Outcome: Lab was unable to be completed do to factors outside my control and will be moved to the next sprint.
 ## Overall Outcome
  
 *[References](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/References)
