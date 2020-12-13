@@ -1,0 +1,1 @@
+Create a table that indicates any external dependencies you might have in terms of equipment or things that are not necessarily under your control.  If there is a cost associated with the dependency include it here and also who you think is going to pay for it.
