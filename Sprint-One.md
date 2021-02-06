@@ -3,6 +3,6 @@
 ## Sprint Objectives: 
 * Set up GNS3 instance on ESXI.
 * Prove connection to remote GNS3 VM instance with the desktop appliance.
-* 
+* Document set up processes. 
 
-Kanban Board
+Sprint One Board
