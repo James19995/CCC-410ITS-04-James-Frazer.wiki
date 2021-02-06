@@ -6,4 +6,4 @@ This sprint is for production environmtne setup and creations.
 * Prove connection to remote GNS3 VM instance with the desktop appliance.
 * Document set up processes. 
 
-Sprint One Board
+[Sprint One Board For Implementation ](https://github.com/James19995/CCC-410ITS-04-James-Frazer/projects/3)
