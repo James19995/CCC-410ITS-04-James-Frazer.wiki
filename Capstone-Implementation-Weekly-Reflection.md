@@ -15,7 +15,6 @@
 
 # Week 2
 ## Task:
-### accomplishments:
 ### Started:
 * Stared Email chain with Devin Paden over getting access to resources 
 ### Completed:
