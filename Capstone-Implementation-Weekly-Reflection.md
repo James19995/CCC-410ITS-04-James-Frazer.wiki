@@ -10,7 +10,7 @@
 * confirmed accurate nature of existing docs 
 ## Skills Used:
 * Understating of technical documentation 
-## Planing:
+## Planning:
 * See about getting access to use school ESXI resources 
 
 # Week 2
@@ -25,18 +25,25 @@
 * Professional communication
 * Understating of technical documentation
 * Relaying of technical information in a digestible format 
-## Planing:
+## Planning:
 * Discussing alternative solutions for GNS3 ESXI (independent ESXI on personal or school resources)  
 * Will use local resources to attempt creation of labs till an ESXI server is usable.
 
 # Week 3
 ## Task:
 ### accomplishments:
+* Confirmed that resources will be given to set up a standalone ESXI instance separate from the production environment
+* Had sprint 1 meeting with Adam Goldstein
 ### Started:
+* gathering resources to effectively and quickly start up the GNS3 and ESXI instances 
 ### Completed:
-## Issues:
-## Skills:
-## Planing:
+* basic instillation guide for quick setup of the environment when access to resources is given
+* collected all installation media for setup
+## Skills Used:
+* Professional communication
+* Understating of technical documentation
+## Planning:
+* next week should see the creation of: ESXI host, Port groups, GNS3 ESXI VM, and proof of remote connection 
 
 # Week 4
 ## Task:
@@ -45,7 +52,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 5
 ## Task:
@@ -54,7 +61,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 6
 ## Task:
@@ -63,7 +70,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 7
 ## Task:
@@ -72,7 +79,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 8
 ## Task:
@@ -81,7 +88,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 9
 ## Task:
@@ -90,7 +97,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 10
 ## Task:
@@ -99,7 +106,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 11
 ## Task:
@@ -108,7 +115,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 12
 ## Task:
@@ -117,7 +124,8 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
+
 # Week 13
 ## Task:
 ### accomplishments:
@@ -125,7 +133,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # week 14
 ## Task:
@@ -134,7 +142,7 @@
 ### Completed:
 ## Issues:
 ## Skills:
-## Planing:
+## Planning:
 
 # Week 15
 ## Task:
