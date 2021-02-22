@@ -48,11 +48,20 @@
 # Week 4
 ## Task:
 ### accomplishments:
+* ESXI obtained & accessible
 ### Started:
+* GNS3 VM configuration 
+* GNS3 Port group configuration 
 ### Completed:
+* GNS3 VM & Port group made  
 ## Issues:
+* ESXI is not accessible as of 2/21/2021
 ## Skills:
+* ESXI/vCenter configuration 
 ## Planning:
+* repair ESXI 
+* start creation of labs (on desk top if necessary) 
+* start sprint 2
 
 # Week 5
 ## Task:
