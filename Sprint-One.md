@@ -1,5 +1,5 @@
 ## Deliverable Statement: 
-This sprint is for production environmtne setup and creations.
+This sprint is for production environment setup & creations. Along with Network configuration & testing.
 
 ## Sprint Objectives: 
 * Set up GNS3 instance on ESXI.
