@@ -7,3 +7,4 @@ This sprint is for production environment setup & creations. Along with Network 
 * Document set up processes. 
 
 [Sprint One Board For Implementation ](https://github.com/James19995/CCC-410ITS-04-James-Frazer/projects/3)
+[Sprint One Progress & Accomplishments](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/Capstone-Implementation-Weekly-Reflection#sprint-1)
