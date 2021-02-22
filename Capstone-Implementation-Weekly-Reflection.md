@@ -1,3 +1,4 @@
+# SPRINT 1
 # Week 1
 ## Task:
 ### accomplishments: 
@@ -63,6 +64,7 @@
 * start creation of labs (on desk top if necessary) 
 * start sprint 2
 
+#SPRINT 2
 # Week 5
 ## Task:
 ### accomplishments:
