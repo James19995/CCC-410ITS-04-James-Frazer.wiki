@@ -7,4 +7,4 @@ This sprint is for finishing the production environment setup. Along with Networ
 * Document set up processes. 
 
 [Sprint Two Board For Implementation ](https://github.com/James19995/CCC-410ITS-04-James-Frazer/projects/3) <br/>
-[Sprint Tow Progress & Accomplishments](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/Capstone-Implementation-Weekly-Reflection#sprint-1)
+[Sprint Tow Progress & Accomplishments](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/Capstone-Implementation-Weekly-Reflection#sprint-2)
