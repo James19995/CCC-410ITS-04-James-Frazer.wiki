@@ -64,7 +64,7 @@
 * start creation of labs (on desk top if necessary) 
 * start sprint 2
 
-#SPRINT 2
+# SPRINT 2
 # Week 5
 ## Task:
 ### accomplishments:
