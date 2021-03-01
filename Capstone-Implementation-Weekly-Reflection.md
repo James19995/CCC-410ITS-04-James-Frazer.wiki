@@ -67,12 +67,17 @@
 # SPRINT 2
 # Week 5
 ## Task:
-### accomplishments:
 ### Started:
+* Discussions with Devin to get my ESXI back in working order
 ### Completed:
+* Set up the sprint 2 goals and objectives 
 ## Issues:
+* ESXI is still unable to access
 ## Skills:
+* Project planning 
 ## Planning:
+* Gather the old lab files and start making changes
+* Continue to work on Getting back access to the ESXI box
 
 # Week 6
 ## Task:
