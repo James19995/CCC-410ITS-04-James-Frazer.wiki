@@ -81,12 +81,27 @@
 
 # Week 6
 ## Task:
-### accomplishments:
+### accomplishments: 
+* Connected GNS3 local to GNS3 VM
+* Connected to web interface for GNS3 VM
 ### Started:
+* Assessing VMs and use case 
 ### Completed:
+* Gained access to ESXI
+* Confirmed remote access to GNS3 VM
+* Network setup GNS3 on ESXI
+* Proof of concept networking on GNS3 with VPCs 
 ## Issues:
+* Appears that GNS3 can not directly access ESXI resources 
 ## Skills:
+* GNS3 configuration 
+* Comprehension of technical documentation 
+* Networking
+* ESXI configuration 
 ## Planning:
+* Prelesional set up documentation
+* Testing for how to best add VMs to the environment
+* Testing of starter files  
 
 # Week 7
 ## Task:
