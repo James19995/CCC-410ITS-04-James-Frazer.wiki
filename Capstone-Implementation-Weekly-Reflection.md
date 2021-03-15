@@ -106,11 +106,19 @@
 # Week 7
 ## Task:
 ### accomplishments:
+* Tested comparison between Web vs App gui and functionality (planning to move forward with web UI for students) 
 ### Started:
+* Assess Starter File Usability 
 ### Completed:
+* Network testing and reliability on small scale 
+* Sent a email to Devan asking for details on the average virtual resources per student in a sec250 class
 ## Issues:
+* Still working on how to best integrated VM and appliance creation remotely
 ## Skills:
 ## Planning:
+* Finish documentation of set up and basic use for GNS3 on ESXI and the GNS3 web gui
+* Further testing on VM implementation
+* Look into networking VPCs to outside networks 
 
 # Week 8
 ## Task:
