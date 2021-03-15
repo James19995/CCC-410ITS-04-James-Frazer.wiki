@@ -115,6 +115,11 @@
 ## Issues:
 * Still working on how to best integrated VM and appliance creation remotely
 ## Skills:
+* Technical trouble shooting 
+* GNS3 configuration 
+* Comprehension of technical documentation 
+* Networking
+* Professional communication 
 ## Planning:
 * Finish documentation of set up and basic use for GNS3 on ESXI and the GNS3 web gui
 * Further testing on VM implementation
