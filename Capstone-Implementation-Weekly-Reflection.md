@@ -125,14 +125,23 @@
 * Further testing on VM implementation
 * Look into networking VPCs to outside networks 
 
+# SPRINT 3
+
 # Week 8
 ## Task:
-### accomplishments:
 ### Started:
+* Documentation on adding appliances (for faculty)
+* Documentation for GNS3 web gui use
+* Virtual appliance testing 
 ### Completed:
-## Issues:
+* Instillation/Setup documentation 
 ## Skills:
+* Professional documentation 
+* GNS3 use
+* ESXI use
 ## Planning:
+* Work on adding and testing virtual appliances
+* Work on documentation 
 
 # Week 9
 ## Task:
