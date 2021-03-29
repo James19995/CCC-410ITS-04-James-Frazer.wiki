@@ -145,12 +145,22 @@
 
 # Week 9
 ## Task:
-### accomplishments:
 ### Started:
+* making custom appliance files
+* documenting appliance files
 ### Completed:
+* student web gui documentation 
 ## Issues:
+* file upload/upload speed to the GNS3 VM is slower than expected from my current device 
 ## Skills:
+* Trouble shooting  
+* Professional documentation 
+* GNS3 use
+* ESXI use
 ## Planning:
+* May attempt file uploads from a VM on the GNS3 VM network to se if speeds improve 
+* Work on adding and testing virtual appliances
+* Work on documentation 
 
 # Week 10
 ## Task:
