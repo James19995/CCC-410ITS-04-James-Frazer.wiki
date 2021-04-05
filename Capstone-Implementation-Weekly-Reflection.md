@@ -165,11 +165,36 @@
 # Week 10
 ## Task:
 ### accomplishments:
+* made or obtained all gns3a files and components for appliances needed in the sec350 class (windows, windows server, CentOS and linux) 
+* uploaded all gns3a files to the repo (some files subject to change).
 ### Started:
+* uploading the needed files to the GNS3 server on esxi
 ### Completed:
+* made windows 10 gns3a file
+* made windows server gns3a file
+* made CentOS gns3a file
+* made linux os gns3a file
+* Got the gns3a file for VyOS from the market place
+* made CentOS vmdk
+* made windows server 2019 vmdk
+* made windows 10 vmdk
+* downloaded files needed for VyOS 
+* emailed Devin / Ali about the resources needed in a standard sec350 class 
+* got a response on the resources per student email. This semester the overall usage per student as of now is - CPUs: 11 - RAM: 20GB - HDD: 384GB
+* got a list of the VM resource break down as well
+* uploaded files for Windows server to the server
+* uploaded files for VyOS to the server
+* tested and confirmed VyOS functionality 
+* created the sprit demo video
 ## Issues:
+* Dealing with the max upload speed to the VM
 ## Skills:
+* GNS3 usage
+* Virtualization 
+* Networking
+* Professional communication
 ## Planning:
+* Create a sec 350 environment with a GNS3 VM using similar if not less rescores 
 
 # Week 11
 ## Task:
