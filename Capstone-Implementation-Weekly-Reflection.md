@@ -169,6 +169,8 @@
 * uploaded all gns3a files to the repo (some files subject to change).
 ### Started:
 * uploading the needed files to the GNS3 server on esxi
+* creating gns3a files
+* creating a sec350 environment 
 ### Completed:
 * made windows 10 gns3a file
 * made windows server gns3a file
