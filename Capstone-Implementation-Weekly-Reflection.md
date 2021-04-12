@@ -215,7 +215,7 @@
 * cleaned up old / broken templates from GNS3 vm
 * Configured the 2 VyOS so that pings and DNS work from the MGNT network to the WAN
 ## Issues:
-* The CentOS8 vm seams to not want to run correctly in gns3 currently looking into how to fix or remake correctly 
+* The CentOS 8 vm dose not want to run correctly in gns3 currently looking into how to fix or remake correctly 
 ## Skills:
 * Instillation and use of CentOS8, Windows 10, Windows Server 2019, VyOS, and Ubuntu
 * GNS3 template configuration and use
