@@ -198,14 +198,35 @@
 ## Planning:
 * Create a sec 350 environment with a GNS3 VM using similar if not less rescores 
 
+# SPRINT 4
+
 # Week 11
 ## Task:
 ### accomplishments:
+* got 10 VMs running in GNS3 vm simultaneously matching the current class room environment
+* Made proof that GNS3 can run the class network on equal or less resources when compared to current class model 
 ### Started:
+* making edits to the gns3a templates
+* looking into qemu and its operations (QEMU is the vitalizer on the GNS3 server)
+* Recording resource usage of the GNS3 VM during network operation 
 ### Completed:
+* made and uploaded final gns3a files for: Windows 10, Windows server 2019, Ubuntu, and VyOS
+* tested the new VM templates in GNS3 with
+* cleaned up old / broken templates from GNS3 vm
+* Configured the 2 VyOS so that pings and DNS work from the MGNT network to the WAN
 ## Issues:
+* The CentOS8 vm seams to not want to run correctly in gns3 currently looking into how to fix or remake correctly 
 ## Skills:
+* Instillation and use of CentOS8, Windows 10, Windows Server 2019, VyOS, and Ubuntu
+* GNS3 template configuration and use
+* Use of QEMU on desk top
+* Interpretation of technical documentation 
+* Basic networking 
 ## Planning:
+* Fix the issue with CentOS 
+* Create classroom environment 
+* Test ability to clone the environment/GNS3 server
+* Update my documentation 
 
 # Week 12
 ## Task:
