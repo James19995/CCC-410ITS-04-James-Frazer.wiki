@@ -231,11 +231,29 @@
 # Week 12
 ## Task:
 ### accomplishments:
+* Finalized all GNS3A files
+* Made an exact replica of the Class environment 
+* Generated data showing  GNS3 comparative resource consumption is lower than the the 1 to 1 base classroom environment 
 ### Started:
+* Testing the ability to clone the GNS3 vm and maintain the environment 
 ### Completed:
+* Revised the gns3a file of CentOS8 
+* Had a successful test of CentOS8 VM deployment 
+* Had a successful network power down and power on in under 30sec
+* Had a successful network power down and power on with no errors 
+* Scheduled my Demo presentation 
 ## Issues:
+* Using OVF to clone is taking longer than expected. May try to install vCenter to see if it would make cloning faster 
 ## Skills:
+* gns3a file configuration
+* general troubleshooting 
+* Use of QEMU on desk top
+* Environment Virtualization and setup 
+* ESXi statistics Monitoring 
 ## Planning:
+* Test methods for cloning 
+* Start finalizing my documentation 
+* Present the environment to get 3rd party perspective on quality and accuracy 
 
 # Week 13
 ## Task:
