@@ -258,11 +258,21 @@
 # Week 13
 ## Task:
 ### accomplishments:
-### Started:
+* Finished documentation
+* confirmed gns3p files can be used as starter files if cloning proves impractical 
 ### Completed:
-## Issues:
+* Documentation file
+* Adding gns3 use documentation to the wiki 
+* tested snapshots
+* tested gns3p files 
+* Edited labs that needed changes
+* Uploaded all files to the Git
 ## Skills:
+* Networking
+* Virtualization 
+* Documentation 
 ## Planning:
+* Make a demo and presentation for class
 
 # week 14
 ## Task:
