@@ -1,3 +1,40 @@
+introduces the project
+explains the objectives 
+summarizes outcomes
+
+organized outline with links to your documentation pages
+
+sidebar that also has an organized outline with links to the wiki pages
+
+Readme or other pages explains code repo 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Welcome to the CCC-410ITS-04-James-Frazer wiki!
 ## Fast links
 * [Home](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki)
