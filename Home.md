@@ -31,11 +31,7 @@ The purpose of this project is to leverage knowledge gained in computer networki
 * [Third Sprint](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/Sprint-Three)
 * [Forth Sprint](https://github.com/James19995/CCC-410ITS-04-James-Frazer/wiki/Sprint-Four)
 
-
-
-sidebar that also has an organized outline with links to the wiki pages
-
-Readme or other pages explains code repo 
+ 
 
 
 
