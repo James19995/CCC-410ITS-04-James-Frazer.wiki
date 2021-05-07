@@ -1,4 +1,4 @@
-1.	Create a network for GNS3 VMS configured as followed:	 ![network](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/network.png?raw=true)
+1.	Create a network for GNS3 VMS configured as followed:	 <br/> ![network](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/network.png?raw=true)
 3.	Go to https://www.gns3.com/software/download-vm
 4.	Chose VMware Workstation and Fusion download for the current version 
 *This will download a zip file with an OVA file
