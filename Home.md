@@ -14,7 +14,7 @@ The purpose of this project is to leverage knowledge gained in computer networki
 * A GNS3 server placed on ESXi has been made and is currently running a mimic of the SEC-350 Class environment 
 * The GNS3 server is running on 8 VCPUS and 20GB of RAM without issue under full load 
 * GNS3a files have been made or sourced for all needed VMs for a SEC-350 Class environment
-* The files can be found with these links: [CentOS.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/Centos.gns3a) [ubuntu-gui.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/ubuntu-gui.gns3a) [VyOS.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/vyos.gns3a) [win10.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/win10.gns3a) [winser2019.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/winser.gns3a)
+* The files can be found with these links: [CentOS.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/Centos.gns3a), [ubuntu-gui.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/ubuntu-gui.gns3a), [VyOS.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/vyos.gns3a), [win10.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/win10.gns3a), [winser2019.gns3a](https://github.com/James19995/CCC-410ITS-04-James-Frazer/blob/master/winser.gns3a)
 * Created personal documentation detailing the creation and use of the GNS3a files and GNS3 environment
 * I saw personal skill growth in project planning, documentation, communication, trouble shooting, vCenter/ESXi, GNS3, virtualization, and networking
 
