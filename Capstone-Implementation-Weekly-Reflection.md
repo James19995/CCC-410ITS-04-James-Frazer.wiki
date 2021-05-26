@@ -274,20 +274,3 @@
 ## Planning:
 * Make a demo and presentation for class
 
-# week 14
-## Task:
-### accomplishments:
-### Started:
-### Completed:
-## Issues:
-## Skills:
-## Planning:
-
-# Week 15
-## Task:
-### accomplishments:
-### Started:
-### Completed:
-## Issues:
-## Skills:
-
